@@ -4,7 +4,7 @@ A high-performance, ultra-modern developer portfolio website designed with a dar
 
 ![Portfolio Preview Showcase](public/preview.png)
 
-## 📌 Key Features
+## 📌 Key Feature
 
 *   **Dark-Themed Aesthetic:** High-quality, glassmorphic UI elements built on a sleek, minimalist zinc/black backdrop. 
 *   **Fully Configurable Admin Panel:** No hardcoded data! Securely log into a hidden `/admin` dashboard to seamlessly manage your Projects, Skills, Certificates, Hero text, and Social Links.
