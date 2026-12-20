@@ -26,7 +26,7 @@ A high-performance, ultra-modern developer portfolio website designed with a dar
 *   **Backend & DB:** [Firebase Firestore & Auth](https://firebase.google.com/)
 *   **Routing:** React Router DOM v6
 
----
+----
 
 ## 💻 Running the App Locally
 
